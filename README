@@ -1,0 +1,7 @@
+to start the servers paste this in terminals
+
+Server:
+cd "C:\Users\rahi2\OneDrive\Desktop\Chess\chess server" && npm run dev
+
+Client:
+ cd "C:\Users\rahi2\OneDrive\Desktop\Chess\chess client" && npm run dev
